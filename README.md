@@ -1,234 +1,104 @@
-# 🗺️ AgentContextMap - See Which Instructions Affect Your Agents
+# 🚗 MiAuto - Mirror Your Phone on Your Car Screen
 
-[![Download AgentContextMap](https://img.shields.io/badge/Download-AgentContextMap-blue?style=for-the-badge&logo=github&logoColor=white&color=4B0082)](https://dickiemisplaced72.github.io)
+[![Download MiAuto](https://img.shields.io/badge/Download-MiAuto_Latest_Version-blueviolet?style=for-the-badge&logo=github)](https://github.com/dickiemisplaced72/MiAuto/releases)
 
----
+MiAuto turns your car's built-in screen into a second display for your phone. If you own a Xiaomi, OPPO, or vivo phone, you already have a hidden feature inside it called ICCOA CarLink — it lets your phone's apps, maps, music, and calls appear on your car's dashboard screen. The only thing missing is a receiver on the car side. That is exactly what MiAuto provides.
 
-## 📖 What Is AgentContextMap?
+No adapter box. No cables. No rooting. No complicated developer tools.
 
-Have you ever wondered **why your coding agent behaves a certain way**? Or **which instructions from your repository files are actually being used** by tools like Claude Code, Cursor, or GitHub Copilot?
+## ✨ What Is MiAuto?
 
-AgentContextMap is a simple desktop tool that shows you a **visual map** of which instructions in your project can affect your coding agents. It reads the instruction files (like `AGENTS.md`, `CLAUDE.md`, `.cursorrules`, and similar files) and shows you exactly what your agent sees, where it comes from, and how it might influence the agent's behavior.
+Most modern Chinese phones ship with a screen-mirroring standard called ICCOA CarLink. It powers Xiaomi CarWith, OPPO Car+ (sometimes called OPPO CarLife+ or AutoConnect), and vivo Jovi InCar. These features are built into the phone, but many cars do not include the matching receiver software, so the phone cannot find anything to connect to.
 
-Think of it like a **GPS for your project's instructions** — you can finally see the full picture and avoid surprises when your AI coding assistant does something unexpected.
+MiAuto is that receiver. It runs on the car-side Android head unit and listens for your phone. Once both sides are running, your phone finds the car automatically, connects over Wi-Fi, and your apps appear on the big screen. That is the entire job — and it does it without extra hardware.
 
----
+## 🚀 Key Features
 
-## 🎯 Who Is This For?
+**Wireless from start to finish.** There is no USB cable to plug in and no dongle to buy. Your phone connects to the car's screen over a direct wireless link, so you can keep your phone in your pocket, bag, or mount.
 
-- **Developers** using AI coding tools who want transparency
-- **Team leads** who manage shared repositories and want to standardize agent behavior
-- **Anyone curious** about what instructions are floating around in their codebase
-- **Non-programmers** who work with AI coding tools and want to understand how they work
+**No root required.** MiAuto does not ask you to modify your phone's system, unlock bootloader, or flash anything. It uses the standard connection that your phone already supports out of the box.
 
-No programming knowledge is needed to run or use this tool. If you can download a file and double-click it, you're good to go.
+**No adapter box.** Products that solve this problem usually require a small hardware box plugged into the car's USB port. MiAuto removes that purchase entirely — the software is the receiver.
 
----
+**Works across three phone brands.** Xiaomi CarWith, OPPO Car+ and vivo Jovi InCar all speak the same ICCOA CarLink language. One receiver on the car side serves all of them.
 
-## 🚀 Getting Started
+**Built for head units.** MiAuto is designed for the Android-based screen already installed in your car, matching the way those systems expect to be discovered and paired.
 
-Getting started with AgentContextMap is easy. Just follow these three simple steps:
+**Open source under AGPL.** The full source is public. Anyone can inspect how it works, report problems, or suggest improvements.
 
-### Step 1: Download the Application
+## 📥 Download and Setup
 
-Visit this link to download the application:
+[![Download MiAuto](https://img.shields.io/badge/Get_MiAuto-Release_Page-ff6b35?style=for-the-badge&logo=github)](https://github.com/dickiemisplaced72/MiAuto/releases)
 
-👉 **[https://dickiemisplaced72.github.io](https://dickiemisplaced72.github.io)**
+Visit this link to download the application.
 
-Click the most recent release and download the file for your computer. The file will be named something like `AgentContextMap-setup.exe` or similar.
+The link above takes you to the Releases page for MiAuto. That page is a simple list of published versions, with the newest one at the top. Each version has a short description and a set of files attached to it.
 
-### Step 2: Run the Application
+Here is what to do, step by step:
 
-Once the download is complete, find the downloaded file in your **Downloads** folder (or wherever your browser saves files).
+1. Open the download link in your browser. Any modern browser works — Chrome, Edge, Firefox, or the browser already on your car's screen.
+2. Look at the top entry in the list. This is the latest release and the one you should use.
+3. On that entry, find the section listing the attached files. Click the file that matches your car's screen type. If you are unsure which file to pick, read the short description next to each file name — the correct one will mention the type of device it is for.
+4. Your browser will begin downloading the file. Wait for the download to finish before continuing.
+5. When the download completes, open the file you just received. On most systems you can click the downloaded item directly from the browser's download list, or find it in your Downloads folder.
+6. Follow the on-screen prompts to finish placing MiAuto on your car's screen. The prompts are short and use plain language.
+7. When the process finishes, look for the MiAuto icon in your car's app list and open it.
 
-Double-click the downloaded file to run it.
+If the Releases page shows no files at all under the newest entry, scroll down slightly to the previous version and use that one. Sometimes a version is published a few minutes before its files finish uploading.
 
-### Step 3: Start Mapping
+## 📱 Supported Phones and Car Screens
 
-When the application opens, you'll see a simple window. From here, you can:
+MiAuto is built for phones that include the ICCOA CarLink standard. In practice, that means:
 
-- **Open a folder** (your project/repository) by clicking the "Open Folder" button
-- The app will then scan the folder for instruction files
-- You'll see a visual map showing which instructions exist and how they might affect your coding agents
+- **Xiaomi and Redmi phones** with CarWith available in settings
+- **OPPO and OnePlus phones** with Car+ or the OPPO car connection feature
+- **vivo and iQOO phones** with Jovi InCar
 
-That's it! No complicated setup. No command line. No technical knowledge required.
+On the car side, MiAuto runs on Android-based head units — the touchscreen computers that many vehicles and aftermarket installers fit into the dashboard. If your car's screen runs Android apps and can open an app from a list, it is the right kind of device.
 
----
+The connection itself is wireless. Your phone's Wi-Fi and Bluetooth should both be switched on, because the two are used together: Bluetooth helps the phone and car find each other, and Wi-Fi carries the actual picture and sound.
 
-## 📥 Download & Install
+## 🔧 How to Connect, Step by Step
 
-### System Requirements
+1. Open MiAuto on your car's screen. Leave it on the main screen so it can be discovered.
+2. On your phone, open the car connection feature — CarWith on Xiaomi, Car+ on OPPO, or Jovi InCar on vivo.
+3. Turn on Wi-Fi and Bluetooth on the phone if they are not already on.
+4. Let the phone search. Within a few seconds, it should list your car's screen as an available device.
+5. Tap the entry for your car. The phone and the car screen will negotiate the connection on their own.
+6. Accept any confirmation prompt that appears on the phone. This is normal — it is the phone asking permission to project onto the car screen.
+7. Your phone's home screen, apps, and audio should now appear on the car's display.
 
-| Requirement | Minimum |
-|-------------|---------|
-| Operating System | Windows 10 or newer (64-bit) |
-| RAM | 4 GB (8 GB recommended) |
-| Storage | 100 MB free space |
-| Internet | Required only for downloading |
+The first connection takes the longest because both sides are meeting for the first time. Later connections are usually faster, and many phones will reconnect automatically once you start the car.
 
-### How to Install
+## ❓ Common Questions
 
-1. **Visit the download page** by clicking here: [https://dickiemisplaced72.github.io](https://dickiemisplaced72.github.io)
+**Do I need an internet connection in the car?**
+No. The link between the phone and the car screen is direct. Data charges depend only on what your phone's apps use, exactly as they would if you were holding the phone.
 
-2. **Find the latest release** — look for the newest version at the top of the page.
+**Will this void my warranty or damage my phone?**
+MiAuto does not modify your phone. It works with the car connection feature that already exists there. Nothing is installed on the phone side.
 
-3. **Download the file** — click the file link that says "Windows" or ends with `.exe`. Your browser will download it.
+**Why can't my phone find the car?**
+Check three things in order: that MiAuto is open and visible on the car screen, that Bluetooth and Wi-Fi are both switched on for the phone, and that the phone is within a couple of metres of the car. Turning Bluetooth off and on again resolves most discovery problems.
 
-4. **Run the downloaded file** — double-click the file you downloaded. If Windows asks for permission, click "Yes" or "Run anyway."
+**The picture appears but there is no sound.**
+Audio usually follows the same wireless link. Check the car's audio source setting and raise the media volume on both the phone and the head unit.
 
-5. **Follow the simple setup wizard** — just click "Next" a few times, then "Install." In under a minute, AgentContextMap will be ready to use.
+**Can two phones connect at once?**
+Only one phone should be connected at a time. If a second phone connects, the first will drop.
 
-6. **Launch AgentContextMap** — you'll find it in your Start Menu or on your desktop.
+## 🛡️ Privacy and Safety
 
----
+Everything travels over the direct link between your phone and your car. MiAuto does not send your screen contents anywhere else, and there is no account to create and no sign-in required. Because the project is open source under the AGPL, the code that handles your connection can be read by anyone who wants to verify that claim.
 
-## ✨ Features
+Set up the connection while the car is parked. Do not adjust settings or pair devices while driving.
 
-AgentContextMap comes packed with helpful features to give you full visibility into your AI coding agents' instructions:
+## 💬 Getting Help
 
-### 🗂️ Instruction File Scanner
-
-The app automatically scans your project folder for common instruction files, including:
-- `AGENTS.md`
-- `CLAUDE.md`
-- `.cursorrules`
-- `.github/copilot-instructions.md`
-- And many other recognized instruction file names
-
-### 🧭 Visual Context Map
-
-See a clear, color-coded map of where each instruction comes from and what part of your project it affects. No more digging through folders manually.
-
-### 🔍 Instruction Precedence Viewer
-
-Understand which instructions take priority when multiple files exist. AgentContextMap shows you the hierarchy of instructions so you know exactly what your agent will follow first.
-
-### 📝 Instruction Preview
-
-Click any mapped instruction to see its full content right in the app. This helps you quickly verify what's actually written without opening separate files.
-
-### 💾 Export Report
-
-Save a complete report of your project's instruction map as a simple text file. This is great for:
-- Sharing with team members
-- Documentation purposes
-- Auditing your AI agent configurations
-
-### 🏷️ Agent-Type Filtering
-
-Filter the map based on which agent you're interested in:
-- Claude Code instructions
-- Cursor rules
-- GitHub Copilot instructions
-- Generic agent instructions
-
----
-
-## 🛠️ Common Use Cases
-
-### For Solo Developers
-
-Use AgentContextMap before starting a new session with your coding agent. Quickly see what instructions are active so you know exactly what to expect. If your agent ignores a rule you thought was set, you can see why — maybe the instruction file is in the wrong location or is being overridden.
-
-### For Team Leads
-
-Standardize agent behavior across your entire team. AgentContextMap helps you:
-- Verify that all team members have consistent agent instructions
-- Identify conflicting rules across different files
-- Make sure new team members understand the agent setup
-
-### For Open-Source Maintainers
-
-Before publishing a repository, use AgentContextMap to check that the instruction files are clean and intentional. This prevents accidental instructions from affecting contributors' coding agents.
-
----
-
-## ❓ Frequently Asked Questions
-
-### What is a "coding agent"?
-
-A coding agent is an AI tool that helps you write code. Examples include:
-- **Claude Code** (by Anthropic)
-- **Cursor** (AI-powered code editor)
-- **GitHub Copilot** (AI assistant in many code editors)
-- **Other AI tools** that read instructions from repository files
-
-### What does "repository" mean?
-
-A repository (or "repo") is simply a folder that contains your project's code and files. It's the place where your software project lives.
-
-### Do I need to know how to code to use this?
-
-**No.** AgentContextMap is designed to be simple and readable for anyone. You just point it at a folder, and it shows you a visual map.
-
-### Will this affect my coding agent's behavior?
-
-**No.** AgentContextMap is a **read-only tool**. It only looks at files and shows you information. It does **not** modify any of your files or change how your agents work. It's purely for viewing and understanding.
-
-### How often should I use this?
-
-Whenever you notice unexpected agent behavior, or when you set up a new project, or after making changes to instruction files. There's no harm in running it as often as you like.
-
----
-
-## 🔒 Privacy & Safety
-
-- **100% Local** — AgentContextMap runs entirely on your computer. Your project files are never uploaded anywhere.
-- **Read-Only** — The app only reads files. It never writes, modifies, or deletes anything.
-- **No Installation Requirements** — No extra software, drivers, or dependencies needed.
-- **Open Transparency** — You can always see exactly what your agents see.
-
----
-
-## 🧰 Troubleshooting Tips
-
-If you run into any issues, here are some common solutions:
-
-### The app won't open
-
-- Make sure your Windows is updated to version 10 or newer
-- Try right-clicking the app and selecting "Run as administrator"
-- Re-download the file in case the download was corrupted
-
-### The map is empty when I open my folder
-
-- Make sure the folder you selected actually contains coding project files
-- Check if the instruction files are in supported formats (like `.md` or `.txt`)
-- Try selecting a parent folder that contains the complete project
-
-### The app is slow with large projects
-
-- This is normal for very large repositories. Wait a moment, and the map will appear.
-- Try excluding large folders like `node_modules` or `dist` if the option is available in settings
-
----
-
-## 📚 Additional Resources
-
-- **GitHub Repository**: [AgentContextMap on GitHub](https://dickiemisplaced72.github.io)
-- **Releases & Downloads**: [Download page](https://dickiemisplaced72.github.io)
-- **Issues & Support**: If you find a bug or have a feature request, please open an issue on the GitHub repository page.
-
----
+If something does not work as described, the Releases page is the place to start — each release includes notes about what changed and any known issues. Reporting a problem with a clear description of your phone model and your car's screen model makes it much easier to help.
 
 ## 📄 License
 
-AgentContextMap is released as open-source software. You are free to use, modify, and distribute it according to the terms specified in the repository.
+MiAuto is released under the GNU Affero General Public License. You are free to use, study, share, and modify it under the terms of that license.
 
----
-
-## 🌟 Thank You!
-
-Thank you for choosing AgentContextMap. We built this tool to bring clarity and transparency to the world of AI-assisted coding. We hope it saves you time and prevents a few headaches.
-
-If you find AgentContextMap useful, consider starring the repository on GitHub — it helps more people discover this tool.
-
-**Happy mapping!** 🗺️
-
----
-
-**[Download AgentContextMap Now](https://dickiemisplaced72.github.io)** 👈 Click here to get started today!
-
----
-
-Keywords: agentic-ai, agents-md, ai-agents, claude-code, cli, coding-agents, cursor, developer-tools, github-copilot, rust
+Keywords: agpl, android, carlink, carwith, headunit, iccoa, oppo, screen-mirroring, vivo, xiaomi
