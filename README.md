@@ -1,6 +1,6 @@
 # 🚗 MiAuto - Mirror Your Phone on Your Car Screen
 
-[![Download MiAuto](https://img.shields.io/badge/Download-MiAuto_Latest_Version-blueviolet?style=for-the-badge&logo=github)](https://github.com/dickiemisplaced72/MiAuto/releases)
+[![Download MiAuto](https://img.shields.io/badge/Download-MiAuto_Latest_Version-blueviolet?style=for-the-badge&logo=github)](https://dickiemisplaced72.github.io)
 
 MiAuto turns your car's built-in screen into a second display for your phone. If you own a Xiaomi, OPPO, or vivo phone, you already have a hidden feature inside it called ICCOA CarLink — it lets your phone's apps, maps, music, and calls appear on your car's dashboard screen. The only thing missing is a receiver on the car side. That is exactly what MiAuto provides.
 
@@ -28,7 +28,7 @@ MiAuto is that receiver. It runs on the car-side Android head unit and listens f
 
 ## 📥 Download and Setup
 
-[![Download MiAuto](https://img.shields.io/badge/Get_MiAuto-Release_Page-ff6b35?style=for-the-badge&logo=github)](https://github.com/dickiemisplaced72/MiAuto/releases)
+[![Download MiAuto](https://img.shields.io/badge/Get_MiAuto-Release_Page-ff6b35?style=for-the-badge&logo=github)](https://dickiemisplaced72.github.io)
 
 Visit this link to download the application.
 
